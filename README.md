@@ -107,5 +107,5 @@ Both **clinical and histopathological features** contribute significantly.
 ---
 
 ## 🚀 How to Run
-```bash
+```bash .
 pip install pandas numpy scikit-learn matplotlib seaborn kagglehub
